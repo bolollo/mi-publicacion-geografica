@@ -27,6 +27,18 @@
         "tema": "medio ambiente",
         "dato_sintetico": true
       }
+    }, {
+      "type": "Feature",
+      "id": "punto-04",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [1.6222, 41.8167]
+      },
+      "properties": {
+        "nombre": "Punto de ejemplo clase",
+        "tema": "medio ambiente",
+        "dato_sintetico": true
+      }
     },
     {
       "type": "Feature",
